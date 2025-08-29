@@ -1,0 +1,57 @@
+<html lang="en">
+
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Login</title>
+      <link rel="stylesheet" href="./src/assets/style/style.css">
+      <link rel="stylesheet" href="./src/assets/style/register.css">
+      <script defer src="./src/assets/js/login.js"></script>
+</head>
+
+<body>
+      <header>
+            <nav>
+                  <div class="nav-wrapper">
+                        <div class="logo">
+                              <h1 class="logo-title">Movies App</h1>
+                        </div>
+                        <div class="nav-items">
+                              <ul class="nav-links">
+                                    <li><a href="/index.html">Home</a></li>
+                                    <li><a href="/login.html">Login</a></li>
+                                    <li><a href="/register.html">Register</a></li>
+                              </ul>
+                        </div>
+                  </div>
+            </nav>
+      </header>
+
+      <main>
+            <section>
+                  <div class="form-wrapper">
+                        <form id="login-form">
+                              <div class="email">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" placeholder="Email" required>
+                              </div>
+                              <div class="password">
+                                    <label for="password">Password</label>
+                                    <input type="password" id="password" placeholder="Password" required>
+                              </div>
+                              <button type="submit">Login</button>
+                        </form>
+                        <div>
+                              <p>
+                                    Don't have an account? <a href="/register.html">Register here</a>.
+                              </p>
+                        </div>
+                  </div>
+            </section>
+      </main>
+      <script src="sweetalert2.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+
+</html>

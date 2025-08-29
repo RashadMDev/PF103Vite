@@ -1,0 +1,65 @@
+<html lang="en">
+
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Register</title>
+      <link rel="stylesheet" href="./src/assets/style/style.css">
+      <link rel="stylesheet" href="./src/assets/style/register.css">
+      <!-- <link rel="stylesheet" href="sweetalert2.min.css"> -->
+</head>
+
+<body>
+      <header>
+            <nav>
+                  <div class="nav-wrapper">
+                        <div class="logo">
+                              <h1 class="logo-title">Movies App</h1>
+                        </div>
+                        <div class="nav-items">
+                              <ul class="nav-links">
+                                    <li><a href="/index.html">Home</a></li>
+                                    <li><a href="/login.html">Login</a></li>
+                                    <li><a href="/register.html">Register</a></li>
+                              </ul>
+                        </div>
+                  </div>
+            </nav>
+      </header>
+
+      <main>
+            <section>
+                  <div class="form-wrapper">
+                        <!-- <form id="register-form">
+                              <div class="userName">
+                                    <label for="username">Username</label>
+                                    <input type="text" id="username" placeholder="Username" required>
+                              </div>
+                              <div class="email">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" placeholder="Email" required>
+                              </div>
+                              <div class="password">
+                                    <label for="password">Password</label>
+                                    <input type="password" id="password" placeholder="Password" required>
+                              </div>
+                              <button type="submit">Register</button>
+                        </form> -->
+                        <form id="register-form">
+                              <input type="text" name="username" id="username" placeholder="Username"><br>
+                              <input type="email" name="email" id="email" placehol der="Email"><br>
+                              <input type="password" name="password" id="password" placeholder="Password"><br>
+                              <button type="submit">Submit</button>
+                        </form>
+
+                        <div id="errors"></div>
+                  </div>
+            </section>
+      </main>
+      <script src="https://cdn.jsdelivr.net/npm/yup@1.4.1/dist/yup.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+      <script src="./src/assets/js/register.js"></script>
+</body>
+
+</html>
